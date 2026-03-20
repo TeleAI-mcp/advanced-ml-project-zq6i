@@ -1,2 +1,3 @@
-# advanced-ml-project-zq6i
-Automated issue comment bot repository
+# Advanced Ml Project Zq6I
+
+Automated issue comment bot repository.
